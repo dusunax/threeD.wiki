@@ -1,6 +1,10 @@
 ## 내용
+
 > Three.js 학습 내용을 각 실습 예제 단위로  
 > github wiki를 활용하여 정리합니다.
 
 ## 목록
+
 - [101 - y축(up)으로 회전하는 빨간 육면체](https://github.com/dusunax/threeJS/wiki/101--y%EC%B6%95(up)%EC%9C%BC%EB%A1%9C-%ED%9A%8C%EC%A0%84%ED%95%98%EB%8A%94-%EB%B9%A8%EA%B0%84-%EC%9C%A1%EB%A9%B4%EC%B2%B4) - 220101
+
+- [102 - 회전하는 지구와 달](https://github.com/dusunax/threeJS/wiki/102---%ED%9A%8C%EC%A0%84%ED%95%98%EB%8A%94-%EC%A7%80%EA%B5%AC%EC%99%80-%EB%8B%AC) - 220101
