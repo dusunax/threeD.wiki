@@ -14,9 +14,9 @@
 230101 
 [[link]](https://dusunax.github.io/threeJS/lecture/lecture102_earth-and-moon/)
 - [103 - 별 모양으로 별 그리기](https://github.com/dusunax/threeJS/wiki/103-%EB%B3%84-%EB%AA%A8%EC%96%91%EC%9C%BC%EB%A1%9C-%EB%B3%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0) - 
-230108 
+230107 
 [[link]](https://dusunax.github.io/threeJS/lecture/lecture103/)
-- [104 - `.glb`, `.fbx` 파일 Load 하기](https://github.com/dusunax/threeJS/wiki/104-glb,-fbx-%ED%8C%8C%EC%9D%BC-Load-%ED%95%98%EA%B8%B0) - 230108 
+- [104 - `.glb`, `.fbx` 파일 Load 하기](https://github.com/dusunax/threeJS/wiki/104-glb,-fbx-%ED%8C%8C%EC%9D%BC-Load-%ED%95%98%EA%B8%B0) - 230107 
 [[link]](https://dusunax.github.io/threeJS/lecture/lecture104_loader/)
 
 2. 기초 VR
